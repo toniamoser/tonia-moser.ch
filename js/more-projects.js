@@ -8,6 +8,22 @@ gsap.registerPlugin(ScrollTrigger);
   const cards   = [ ...section.querySelectorAll(".mp-card--left, .mp-card--right") ];
   const sticker = section.querySelector(".more-projects__sticker");
 
+  // Projekt-IDs stehen am <section>-Element als data-projects="id1,id2".
+  const selected = (section.dataset.projects || '').split(',').map(id => id.trim());
+  const allProjects = window.portfolioProjects || [];
+  cards.forEach((card, index) => {
+    const project = allProjects.find(item => item.id === selected[index]);
+    if (!project) return;
+    card.href = project.link;
+    const image = card.querySelector('.mp-card__media img');
+    const label = card.querySelector('.mp-card__label');
+    const plainTitle = project.title.replace(/<br\s*\/?\s*>/gi, ' ').replace(/<[^>]+>/g, '');
+    card.setAttribute('aria-label', plainTitle);
+    if (image) { image.src = project.image; image.alt = plainTitle; }
+    if (label) label.innerHTML = project.title;
+  });
+
+
   // Cards pop-in
   gsap.fromTo(
     cards,
