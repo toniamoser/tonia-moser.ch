@@ -371,3 +371,10 @@ letter-spacing: -0.36px;
 .project-text-link:hover {
    text-decoration: underline;
 }
+
+@media (max-width: 600px) {
+  body > .project-steps__copy {
+    padding-inline: min(8vw, 64px);
+    box-sizing: border-box;
+  }
+}
