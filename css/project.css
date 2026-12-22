@@ -378,3 +378,12 @@ letter-spacing: -0.36px;
     box-sizing: border-box;
   }
 }
+
+.project-hero__eyebrow {
+  font-size: 1.2rem;
+}
+
+.project-hero__eyebrow .h3-highlight {
+  font-size: inherit;
+  padding-bottom: 1vw;
+}

@@ -373,3 +373,50 @@ color: #EA68CF;
     bottom: clamp(-80px, -8vh, 40px);
   }
 }
+
+
+/* ===== Kompetenzbereich – Ergänzungen ===== */
+
+
+/* ===== WHAT I BRING ===== */
+
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: none;
+  gap: clamp(40px, 10vh, 72px);
+}
+
+@media (max-width: 1024px) {
+  .skills-list {
+    grid-template-columns: 1fr;
+    max-width: 760px;
+  }
+}
+
+.skills-item h3 {
+  margin-bottom: 1vw;
+}
+
+.skills-item p {
+  margin: 0;
+}
+
+.skills-number {
+  color: #EA68CF;
+}
+
+
+/* ===== ABOUT VIDEO ===== */
+
+.about-video__player {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.about-video__download {
+  text-align: center;
+  margin-top: 12px;
+}

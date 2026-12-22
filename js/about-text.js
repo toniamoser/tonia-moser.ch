@@ -2,7 +2,9 @@
 gsap.registerPlugin(ScrollTrigger);
 
 (() => {
-  const blocks = gsap.utils.toArray("#about-text .about-text__block");
+  const blocks = gsap.utils.toArray(
+  "#about-text .about-text__block, .project-steps__copy"
+);
   blocks.forEach((el, i) => {
     gsap.fromTo(el,
       { y: 20, opacity: 0 },

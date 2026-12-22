@@ -4,6 +4,8 @@
   padding-block: clamp(72px, 12vh, 120px);
 }
 
+
+
 .projects-intro__inner {
   max-width: 1200px;
   margin: 0 auto;
@@ -139,4 +141,8 @@
   }
   .projects__sticker { right: 6%; top: 16px; }
   .projects__scribble { left: -25px; bottom: -60px; width: 220px; }
+}
+
+.project-hero__eyebrow .h3-highlight.project-hero__client {
+  font-size: 1rem !important;
 }
