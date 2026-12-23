@@ -47,17 +47,27 @@
   z-index: 1;
 }
 
+
 .projects__grid {
   display: grid;
-  grid-template-columns: repeat(20, minmax(0, 1fr));
-  grid-template-rows: repeat(2, clamp(260px, 32vw, 400px));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-rows:
+    repeat(2, clamp(260px, 32vw, 400px))
+    clamp(200px, 24vw, 300px);
   gap: 20px;
 }
 
 .projects__grid > .project-tile:nth-child(1),
-.projects__grid > .project-tile:nth-child(4) { grid-column: span 13; }
+.projects__grid > .project-tile:nth-child(4) {
+  grid-column: span 4;
+}
+
 .projects__grid > .project-tile:nth-child(2),
-.projects__grid > .project-tile:nth-child(3) { grid-column: span 7; }
+.projects__grid > .project-tile:nth-child(3),
+.projects__grid > .project-tile:nth-child(n+5) {
+  grid-column: span 2;
+}
+
 
 .project-tile {
   position: relative;

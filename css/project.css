@@ -38,9 +38,10 @@
 .project-hero__client::after{
   content:"";
   position:absolute;
-  left:0; bottom:-2px;
-  width:100%; height:12px;
-  background: url("../img/striche/underline.svg")
+  left:0; 
+  bottom:-4px;
+  width:100%; 
+height: clamp(5px, 1vw, 12px);  background: url("../img/striche/underline.svg")
               no-repeat left bottom / 100% 100%;
 }
 
