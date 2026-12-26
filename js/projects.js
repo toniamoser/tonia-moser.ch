@@ -22,7 +22,7 @@ window.portfolioProjects = [
       "sticker": "img/stickers/SVG/goal.svg"
     },
     "title": "klick mich<br> weg",
-    "image": "img/repower/repower_hero-visual.png",
+    "image": "img/Klickmichweg/Klick-mich-weg_ Sujet1.webp",
     "link": "klick-mich-weg.html"
   },
   {
@@ -55,7 +55,7 @@ window.portfolioProjects = [
       "sticker": "img/stickers/SVG/goal.svg"
     },
     "title": "kunst<br> erleben",
-    "image": "img/repower/repower_hero-visual.png",
+    "image": "img/Theater-Neumarkt/Neumarkt-Preroll.webp",
     "link": "theater-neumarkt.html"
   },
   {
